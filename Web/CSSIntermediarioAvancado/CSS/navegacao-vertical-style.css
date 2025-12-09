@@ -1,0 +1,70 @@
+ul#lista-de-afazeres {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+}
+
+ul#lista-de-afazeres a{
+	
+	width: 200px;
+	height: 40px;
+	display: block;
+	color: #000;
+	text-decoration: none;
+	text-indent: 40px;
+	line-height: 40px;
+	background:#f7b600 url('../images/menu.png') no-repeat left bottom;
+}
+
+ul#lista-de-afazeres a:hover{
+	background-position: right bottom;
+	background-color: #f99200;
+	color: white;
+}
+
+a:hover, #lista-de-afazeres .selecionado a{
+	background-position: right bottom;
+	background-color: #f99200;
+	color: #fff;
+}
+
+
+
+
+ul#lista-de-afazeres-horizontal {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	width: 720px;
+	background: #159cb0 url('../images/fundo-horizontal.png') repeat-x; 
+	float: left;
+}
+
+ul#lista-de-afazeres-horizontal a {
+	float: left;
+}
+
+
+ul#lista-de-afazeres-horizontal a {
+	display: block;
+	padding: 0 2em;
+	line-height: 2.2em;
+	text-decoration: none;
+	color: #fff;
+	background: url('../images/divisor.png') repeat-y left top;
+}
+
+ul#lista-de-afazeres-horizontal .primeiro a {
+	background: none;
+}
+
+ul#lista-de-afazeres-horizontal a:hover{
+	color: #085662;
+	background: #44cade;
+}	
+
+a:hover, #lista-de-afazeres-horizontal .selecionado a {
+	background: #44cade;
+	color: #085662;
+	
+}

@@ -1,0 +1,9 @@
+@font-face {
+	font-family: "Bring Heart";
+	src: url('../ED/BringHeart.woff');
+}
+
+h1 {
+	font-size: 6em;
+	font-family: "Bring Heart";
+}

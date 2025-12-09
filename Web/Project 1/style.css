@@ -1,0 +1,62 @@
+body {
+	background: #f4f4f4;
+}
+
+a {
+	text-decoration: none;
+	padding: 5px;
+}
+
+a:link, a:visited {
+	color: darkblue;
+}
+
+a:hover {
+	color: grey;
+	background: rosybrown;
+}
+
+a:active {
+	color: brown;
+}
+.conteudo {
+	background: blue;
+	border: 1px solid red;
+	width: 200px;
+	height: 200px;
+}
+
+.conteudo1 {
+	background: blue;
+	border: 1px solid red;
+	width: 200px;
+	height: 200px;
+	margin: 10px;
+	float: right;
+}
+
+.noticia {
+	background: blueviolet;
+	padding: 5px;
+	width: 280px;
+	margin: 7px;
+	float: left;
+}
+
+.clear {
+	clear: both;
+}
+
+.imagemgaleria {
+	background: brown;
+	width: 280px;
+	padding: 10px;
+	float: left;
+}
+
+
+
+#principal{
+	width: 980px;
+	border: 1px solid red;
+}

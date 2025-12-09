@@ -1,0 +1,55 @@
+a {
+	padding: 10px;
+	text-decoration: none;
+}
+a:link, a:visited{
+	color: white;
+}
+a:hover {
+	color: #ff9454;
+	background: white;
+}
+a:active {
+	color: darkgrey;
+}
+h1 {
+	font-size: 45px;
+	position: relative;
+	bottom: -25%;
+	text-align: center;
+}
+.body {
+	background-color: lightgray;
+}
+.upperpart {
+	height: 200px;
+	background: #ff9454;
+}
+.links	{
+	position: relative;
+	bottom: -30%;
+	font-size: 25px;
+	text-align: center;
+}
+.post1 {
+	width: 650px;
+	margin-top: 20px;
+	padding: 20px;
+	float: left;
+	background-color: white;
+}
+.sideposts {
+	margin: 20px;
+	padding: 20px;
+	width: 300px;
+	background-color: white;
+	float: left;
+}
+.sideposttitle {
+	background-color: lightgray;
+	padding: 10px;
+}
+.sidepostlink {
+	color: yellow;
+	text-decoration: underline;
+}
